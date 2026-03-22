@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>إنشاء حساب جديد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <form>
+            <h2>إنشاء حساب</h2>
+            <div class="input-group">
+                <input type="text" placeholder="الاسم الأول" required>
+                <input type="text" placeholder="الاسم الأخير" required>
+            </div>
+            <input type="number" placeholder="العمر" min="1">
+            <select>
+                <option value="" disabled selected>الجنس</option>
+                <option value="male">ذكر</option>
+                <option value="female">أنثى</option>
+            </select>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <input type="password" placeholder="كلمة المرور" required>
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">أوافق على الشروط والأحكام</label>
+            </div>
+            <button type="submit">تسجيل</button>
+            <div class="links">
+                <a href="index.html">لدي حساب بالفعل؟</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
